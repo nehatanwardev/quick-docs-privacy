@@ -5,44 +5,115 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quick Docs: Privacy Policy</title>
 <meta name="description" content="Privacy policy for the Quick Docs app. Your documents stay on your phone.">
+<meta name="theme-color" content="#2F7BD3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='18 18 72 72'%3E%3Crect x='18' y='18' width='72' height='72' rx='16' fill='%23245FA8'/%3E%3Cpath fill='%23fff' d='M41 31h18l13 13v29a4 4 0 0 1-4 4H41a4 4 0 0 1-4-4V35a4 4 0 0 1 4-4z'/%3E%3Cpath fill='%23F59E0B' d='M57 45 45 60.5h8L50.5 71 63 55h-8z'/%3E%3C/svg%3E">
 <style>
-  :root { color-scheme: light dark; --text: #1b2733; --muted: #566473; --bg: #ffffff; --accent: #1f5fa8; }
-  @media (prefers-color-scheme: dark) { :root { --text: #e6ebf1; --muted: #a3b0bd; --bg: #12181f; --accent: #8dbcf0; } }
-  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 640px; margin: 0 auto; padding: 48px 20px 72px; }
-  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 4px; }
-  h2 { font-size: 19px; margin: 30px 0 4px; }
-  p { margin: 0 0 12px; }
-  .date { color: var(--muted); margin-bottom: 24px; }
-  a { color: var(--accent); overflow-wrap: anywhere; }
+  :root {
+    color-scheme: light dark;
+    --page: #eef3f9; --sheet: #ffffff; --text: #16283c; --soft: #52657a;
+    --line: #dde6f0; --accent: #1f5fa8;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #0e151d; --sheet: #17212c; --text: #e7edf4; --soft: #a4b3c3;
+      --line: #2a3846; --accent: #8fc0f5;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    background: var(--page); color: var(--text);
+    font: 17px/1.65 "Avenir Next", "Segoe UI", Roboto, system-ui, -apple-system, sans-serif;
+  }
+  header {
+    background: linear-gradient(120deg, #2f7bd3, #174a87); color: #fff;
+    padding: 56px 24px 128px;
+  }
+  .head, main { max-width: 820px; margin: 0 auto; }
+  .head { max-width: 788px; display: flex; align-items: center; gap: 28px; }
+  .head svg { flex: none; width: 92px; height: 92px; }
+  .app { font-size: 18px; font-weight: 600; color: #d8e8fa; }
+  h1 { font-size: clamp(32px, 6vw, 46px); line-height: 1.12; font-weight: 700; letter-spacing: -.015em; }
+  .date { margin-top: 8px; font-size: 16px; color: #d8e8fa; }
+  main { padding: 0 16px; margin-top: -80px; }
+  .sheet {
+    background: var(--sheet); border-radius: 20px; padding: 40px 44px 20px;
+    box-shadow: 0 12px 40px rgba(15, 45, 85, .12);
+  }
+  .intro { font-size: 20px; line-height: 1.5; padding-bottom: 28px; }
+  section {
+    display: grid; grid-template-columns: 230px 1fr; gap: 6px 32px;
+    padding: 24px 0; border-top: 1px solid var(--line);
+  }
+  h2 { font-size: 18px; line-height: 1.4; font-weight: 700; color: var(--accent); text-wrap: balance; }
+  section p { max-width: 62ch; }
+  a { color: var(--accent); text-underline-offset: 3px; overflow-wrap: anywhere; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  footer { padding: 28px 24px 48px; text-align: center; font-size: 15px; color: var(--soft); }
+  @media (max-width: 640px) {
+    header { padding: 36px 20px 112px; }
+    .head { gap: 18px; }
+    .head svg { width: 68px; height: 68px; }
+    .sheet { padding: 28px 22px 8px; border-radius: 18px; }
+    .intro { font-size: 18px; }
+    section { grid-template-columns: 1fr; padding: 20px 0; }
+  }
+  @media print {
+    header { background: none; color: #000; padding: 0 0 16px; }
+    .app, .date { color: #444; }
+    main { margin-top: 0; } .sheet { box-shadow: none; padding: 0; }
+  }
 </style>
 </head>
 <body>
+<header>
+  <div class="head">
+    <svg viewBox="18 18 72 72" aria-hidden="true">
+      <rect x="18" y="18" width="72" height="72" rx="17" fill="#fff" fill-opacity=".16"/>
+      <path fill="#fff" d="M41,31 H59 L72,44 V73 A4,4 0 0 1 68,77 H41 A4,4 0 0 1 37,73 V35 A4,4 0 0 1 41,31 Z"/>
+      <path fill="#A9CBF2" d="M59,31 L72,44 H62 A3,3 0 0 1 59,41 Z"/>
+      <path fill="#F59E0B" d="M57,45 L45,60.5 H53 L50.5,71 L63,55 H55 Z"/>
+    </svg>
+    <div>
+      <p class="app">Quick Docs</p>
+      <h1>Privacy Policy</h1>
+      <p class="date">Effective date: 1 January 2027</p>
+    </div>
+  </div>
+</header>
 <main>
-  <h1>Quick Docs: Privacy Policy</h1>
-  <p class="date">Effective date: 1 January 2027</p>
-  <p>Quick Docs keeps copies of the PDFs and images you choose, so you can open them quickly.</p>
+  <div class="sheet">
+    <p class="intro">Quick Docs keeps copies of the PDFs and images you choose, so you can open them quickly.</p>
 
-  <h2>Your documents stay on your phone</h2>
-  <p>Copies are kept in the app's private folder. We cannot see them and they are never sent to us.</p>
-
-  <h2>We collect no data</h2>
-  <p>There is no account, server, analytics, tracking or advertising.</p>
-
-  <h2>Files you pick</h2>
-  <p>The app can read only the files you choose in your phone's file picker. It never changes the originals.</p>
-
-  <h2>Opening a document</h2>
-  <p>When you tap a document, your phone opens it in a viewer app. That app's own privacy policy applies there.</p>
-
-  <h2>App lock</h2>
-  <p>If you turn it on, your phone checks your fingerprint or PIN. Quick Docs only learns whether the check passed.</p>
-
-  <h2>Removing documents</h2>
-  <p>Remove moves a document to the Removed list; its copy stays on your phone. To erase every copy, clear the app's data or uninstall the app. Keep your originals safe first.</p>
-
-  <h2>Contact</h2>
-  <p><a href="mailto:hritikrajput.dev@gmail.com">hritikrajput.dev@gmail.com</a></p>
+    <section>
+      <h2>Your documents stay on your phone</h2>
+      <p>Copies are kept in the app's private folder. We cannot see them and they are never sent to us.</p>
+    </section>
+    <section>
+      <h2>We collect no data</h2>
+      <p>There is no account, server, analytics, tracking or advertising.</p>
+    </section>
+    <section>
+      <h2>Files you pick</h2>
+      <p>The app can read only the files you choose in your phone's file picker. It never changes the originals.</p>
+    </section>
+    <section>
+      <h2>Opening a document</h2>
+      <p>When you tap a document, your phone opens it in a viewer app. That app's own privacy policy applies there.</p>
+    </section>
+    <section>
+      <h2>App lock</h2>
+      <p>If you turn it on, your phone checks your fingerprint or PIN. Quick Docs only learns whether the check passed.</p>
+    </section>
+    <section>
+      <h2>Removing documents</h2>
+      <p>Remove moves a document to the Removed list; its copy stays on your phone. To erase every copy, clear the app's data or uninstall the app. Keep your originals safe first.</p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this policy? Write to <a href="mailto:hritikrajput.dev@gmail.com">hritikrajput.dev@gmail.com</a></p>
+    </section>
+  </div>
 </main>
+<footer>Quick Docs for Android</footer>
 </body>
 </html>
